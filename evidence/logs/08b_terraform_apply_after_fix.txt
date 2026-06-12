@@ -1,0 +1,7 @@
+$ terraform apply -no-color -auto-approve tfplan
+
+aws_instance.app_server: Creating...
+aws_instance.app_server: Still creating... [10s elapsed]
+aws_instance.app_server: Creation complete after 16s [id=i-06af0a59b30b0dc0e]
+
+Apply complete! Resources: 1 added, 0 changed, 0 destroyed.

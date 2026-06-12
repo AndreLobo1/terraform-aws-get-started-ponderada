@@ -1,0 +1,164 @@
+$ aws ec2 describe-instances --instance-ids i-06af0a59b30b0dc0e --region us-west-2
+
+{
+    "Reservations": [
+        {
+            "ReservationId": "r-01081cce88c1f3298",
+            "OwnerId": "380607195042",
+            "Groups": [],
+            "Instances": [
+                {
+                    "Architecture": "x86_64",
+                    "BlockDeviceMappings": [
+                        {
+                            "DeviceName": "/dev/sda1",
+                            "Ebs": {
+                                "AttachTime": "2026-06-12T04:53:08+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-04a6d3fbd84de4a7d"
+                            }
+                        }
+                    ],
+                    "ClientToken": "terraform-20260612045306041100000001",
+                    "EbsOptimized": false,
+                    "EnaSupport": true,
+                    "Hypervisor": "xen",
+                    "NetworkInterfaces": [
+                        {
+                            "Association": {
+                                "IpOwnerId": "amazon",
+                                "PublicDnsName": "ec2-44-243-22-61.us-west-2.compute.amazonaws.com",
+                                "PublicIp": "44.243.22.61"
+                            },
+                            "Attachment": {
+                                "AttachTime": "2026-06-12T04:53:07+00:00",
+                                "AttachmentId": "eni-attach-018ba5348847c1751",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 0,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "",
+                            "Groups": [
+                                {
+                                    "GroupId": "sg-01ef53b6c755abb7d",
+                                    "GroupName": "default"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "06:20:5b:0c:84:5d",
+                            "NetworkInterfaceId": "eni-025371e2c51a44b4a",
+                            "OwnerId": "380607195042",
+                            "PrivateDnsName": "ip-172-31-39-167.us-west-2.compute.internal",
+                            "PrivateIpAddress": "172.31.39.167",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Association": {
+                                        "IpOwnerId": "amazon",
+                                        "PublicDnsName": "ec2-44-243-22-61.us-west-2.compute.amazonaws.com",
+                                        "PublicIp": "44.243.22.61"
+                                    },
+                                    "Primary": true,
+                                    "PrivateDnsName": "ip-172-31-39-167.us-west-2.compute.internal",
+                                    "PrivateIpAddress": "172.31.39.167"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-0bd630762d66d443f",
+                            "VpcId": "vpc-0c21ade1ddf9f3df7",
+                            "InterfaceType": "interface",
+                            "Operator": {
+                                "Managed": false
+                            }
+                        }
+                    ],
+                    "RootDeviceName": "/dev/sda1",
+                    "RootDeviceType": "ebs",
+                    "SecurityGroups": [
+                        {
+                            "GroupId": "sg-01ef53b6c755abb7d",
+                            "GroupName": "default"
+                        }
+                    ],
+                    "SourceDestCheck": true,
+                    "Tags": [
+                        {
+                            "Key": "Name",
+                            "Value": "learn-terraform"
+                        }
+                    ],
+                    "VirtualizationType": "hvm",
+                    "CpuOptions": {
+                        "CoreCount": 1,
+                        "ThreadsPerCore": 2
+                    },
+                    "CapacityReservationSpecification": {
+                        "CapacityReservationPreference": "open"
+                    },
+                    "HibernationOptions": {
+                        "Configured": false
+                    },
+                    "MetadataOptions": {
+                        "State": "applied",
+                        "HttpTokens": "required",
+                        "HttpPutResponseHopLimit": 2,
+                        "HttpEndpoint": "enabled",
+                        "HttpProtocolIpv6": "disabled",
+                        "InstanceMetadataTags": "disabled"
+                    },
+                    "EnclaveOptions": {
+                        "Enabled": false
+                    },
+                    "BootMode": "uefi-preferred",
+                    "PlatformDetails": "Linux/UNIX",
+                    "UsageOperation": "RunInstances",
+                    "UsageOperationUpdateTime": "2026-06-12T04:53:07+00:00",
+                    "PrivateDnsNameOptions": {
+                        "HostnameType": "ip-name",
+                        "EnableResourceNameDnsARecord": false,
+                        "EnableResourceNameDnsAAAARecord": false
+                    },
+                    "MaintenanceOptions": {
+                        "AutoRecovery": "default",
+                        "RebootMigration": "default"
+                    },
+                    "CurrentInstanceBootMode": "uefi",
+                    "NetworkPerformanceOptions": {
+                        "BandwidthWeighting": "default"
+                    },
+                    "Operator": {
+                        "Managed": false
+                    },
+                    "InstanceId": "i-06af0a59b30b0dc0e",
+                    "ImageId": "ami-096f5760b00bcd95c",
+                    "State": {
+                        "Code": 16,
+                        "Name": "running"
+                    },
+                    "PrivateDnsName": "ip-172-31-39-167.us-west-2.compute.internal",
+                    "PublicDnsName": "ec2-44-243-22-61.us-west-2.compute.amazonaws.com",
+                    "StateTransitionReason": "",
+                    "AmiLaunchIndex": 0,
+                    "ProductCodes": [],
+                    "InstanceType": "t3.micro",
+                    "LaunchTime": "2026-06-12T04:53:07+00:00",
+                    "Placement": {
+                        "AvailabilityZoneId": "usw2-az2",
+                        "GroupName": "",
+                        "Tenancy": "default",
+                        "AvailabilityZone": "us-west-2a"
+                    },
+                    "Monitoring": {
+                        "State": "disabled"
+                    },
+                    "SubnetId": "subnet-0bd630762d66d443f",
+                    "VpcId": "vpc-0c21ade1ddf9f3df7",
+                    "PrivateIpAddress": "172.31.39.167",
+                    "PublicIpAddress": "44.243.22.61"
+                }
+            ]
+        }
+    ]
+}

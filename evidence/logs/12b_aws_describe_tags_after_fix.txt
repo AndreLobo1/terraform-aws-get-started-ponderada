@@ -1,0 +1,12 @@
+$ aws ec2 describe-tags --filters Name=resource-id,Values=i-06af0a59b30b0dc0e --region us-west-2
+
+{
+    "Tags": [
+        {
+            "Key": "Name",
+            "ResourceId": "i-06af0a59b30b0dc0e",
+            "ResourceType": "instance",
+            "Value": "learn-terraform"
+        }
+    ]
+}

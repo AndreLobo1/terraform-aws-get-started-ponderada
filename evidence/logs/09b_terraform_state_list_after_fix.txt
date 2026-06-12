@@ -1,0 +1,4 @@
+$ terraform state list
+
+data.aws_ami.ubuntu
+aws_instance.app_server

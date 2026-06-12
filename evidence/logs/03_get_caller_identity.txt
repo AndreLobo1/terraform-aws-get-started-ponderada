@@ -1,0 +1,7 @@
+$ aws sts get-caller-identity
+
+{
+    "UserId": "AIDAVRHPU46RDAO7RKMMX",
+    "Account": "380607195042",
+    "Arn": "arn:aws:iam::380607195042:user/codex-enderecamento-deployer"
+}
